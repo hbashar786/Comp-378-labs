@@ -15,3 +15,5 @@ data/
 cifar10_subset/
 .venv-tf/
 *.pth
+*.pt
+*.pt
