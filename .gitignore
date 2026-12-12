@@ -17,3 +17,4 @@ cifar10_subset/
 *.pth
 *.pt
 *.pt
+m12-sst2-checkpoint/
